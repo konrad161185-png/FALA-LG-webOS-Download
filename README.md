@@ -2,15 +2,15 @@
 
 Słuchaj radia na telewizorze LG. Wybierz jedną z 18 stacji lub znajdź kolejne w katalogu Radio Browser. Pilotem zmienisz stację, powiększysz wizualizację i przełączysz motyw.
 
-**[Pobierz FALA 0.10.0 na LG webOS · IPK](https://github.com/konrad161185-png/FALA-LG-webOS-Download/releases/download/v0.10.0/pl.fala.radio_0.10.0_all.ipk)**  ·  [Instrukcja instalacji](#instalacja)  ·  [Wydanie 0.10.0](https://github.com/konrad161185-png/FALA-LG-webOS-Download/releases/tag/v0.10.0)
+**[Pobierz FALA 0.11.0 na LG webOS · IPK](https://github.com/konrad161185-png/FALA-LG-webOS-Download/releases/download/v0.11.0/pl.fala.radio_0.11.0_all.ipk)**  ·  [Instrukcja instalacji](#instalacja)  ·  [Wydanie 0.11.0](https://github.com/konrad161185-png/FALA-LG-webOS-Download/releases/tag/v0.11.0)
 
 ![Ekran radia w motywie klasycznym](images/klasyczny.jpg)
 
-## Co nowego w 0.10.0
+## Co nowego w 0.11.0
 
-- Po zmianie stacji FALA zamyka poprzednie połączenie i czyści bufory odtwarzacza.
-- Przed rozpoczęciem odtwarzania aplikacja gromadzi 2,5 sekundy dźwięku, a przy alternatywnej próbie 4 sekundy. Start może potrwać nieco dłużej.
-- Po błędzie strumienia FALA podejmuje do trzech prób ponownego połączenia. Na zgodnych telewizorach zachowuje animowane tło, dzięki czemu po wznowieniu radia zmniejsza się ryzyko powrotu wygaszacza.
+- FALA przekazuje dźwięk do odtwarzacza przed analizą rytmu lampek. Większe porcje danych i zmiany w sposobie zabezpieczania kodu zmniejszają obciążenie procesora.
+- Przed startem aplikacja gromadzi 4 sekundy dźwięku. Przy uzupełnianiu bufora i alternatywnej próbie połączenia czeka na 6 sekund zapasu. Uruchomienie stacji może przez to potrwać nieco dłużej.
+- Animacja śniegu i lampek wymaga mniej pracy procesora. Aktywne tło nadal pomaga zapobiegać uruchomieniu wygaszacza podczas słuchania radia.
 
 ## Logotypy stacji
 
@@ -53,19 +53,20 @@ To wydanie testowe dla **LG webOS TV**. Do instalacji potrzebujesz komputera i a
 
 5. Otwórz terminal w folderze z pobranym instalatorem. Zainstaluj i uruchom aplikację. Jeśli masz już sparowany telewizor, użyj jego nazwy zamiast fala.
 
-       ares-install -d fala pl.fala.radio_0.10.0_all.ipk
+       ares-install -d fala pl.fala.radio_0.11.0_all.ipk
        ares-launch -d fala pl.fala.radio
 
 **Sesja Developer Mode jest ograniczona czasowo.** Przed jej wygaśnięciem użyj **EXTEND** przy aktywnym połączeniu z internetem. [Instrukcja LG ze zdjęciami i opisem parowania](https://webostv.developer.lge.com/develop/getting-started/developer-mode-app).
 
 ## Zgodność i dane
 
-FALA obsługuje bezpośrednie strumienie MP3 i AAC. Pakiet 0.10.0 sprawdzono na LG 55QNED87T6B po przełączeniu 20 stacji. Na innych modelach dostępność funkcji może się różnić.
+FALA obsługuje bezpośrednie strumienie MP3 i AAC. Pakiet 0.11.0 sprawdzono na LG 55QNED87T6B po przełączeniu 20 stacji. Na innych modelach dostępność funkcji może się różnić.
 
 Stacje i ustawienia są zapisywane lokalnie. Aplikacja korzysta z serwerów nadawców, w tym przez HTTP. Wyszukiwana nazwa trafia do Radio Browser. Informacje i grafiki pochodzą też ze stron nadawców, Online Radio Box, Deezer i iTunes. Przy wyszukiwaniu okładek tytuł i wykonawca mogą trafiać do serwisów muzycznych. Pogodę dostarcza [Open-Meteo](https://open-meteo.com/), a flagi FlagCDN.
 
 ## Historia wydań
 
+- **0.11.0** · Płynniejsze odtwarzanie po zmianie stacji i mniejsze obciążenie procesora.
 - **0.10.0** · Buforowanie dźwięku i zachowanie animowanego tła przy ponownym łączeniu.
 - **0.9.0** · Logotypy własnych stacji i uzupełnianie brakujących grafik.
 - **0.8.0** · Katalog internetowy, dodawanie i usuwanie stacji.
