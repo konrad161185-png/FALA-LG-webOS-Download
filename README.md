@@ -1,16 +1,43 @@
-# FALA · Radio na LG webOS
+# FALA · Radio i podcasty na LG webOS
 
-Słuchaj radia na telewizorze LG. Wybierz jedną z 18 stacji lub znajdź kolejne w katalogu Radio Browser. Pilotem zmienisz stację, powiększysz wizualizację i przełączysz motyw.
+Słuchaj radia i podcastów na telewizorze LG. Wybierz jedną z 18 stacji lub znajdź kolejne w katalogu Radio Browser. Pilotem zmienisz stację, powiększysz wizualizację i przełączysz motyw.
 
-**[Pobierz FALA 0.11.0 na LG webOS · IPK](https://github.com/konrad161185-png/FALA-LG-webOS-Download/releases/download/v0.11.0/pl.fala.radio_0.11.0_all.ipk)**  ·  [Instrukcja instalacji](#instalacja)  ·  [Wydanie 0.11.0](https://github.com/konrad161185-png/FALA-LG-webOS-Download/releases/tag/v0.11.0)
+**[Pobierz FALA 0.16.0 na LG webOS · IPK](https://github.com/konrad161185-png/FALA-LG-webOS-Download/releases/download/v0.16.0/pl.fala.radio_0.16.0_all.ipk)**  ·  [Instrukcja instalacji](#instalacja)  ·  [Wydanie 0.16.0](https://github.com/konrad161185-png/FALA-LG-webOS-Download/releases/tag/v0.16.0)
 
 ![Ekran radia w motywie klasycznym](images/klasyczny.jpg)
 
-## Co nowego w 0.11.0
+## Zmiany od wersji 0.11.0
 
-- FALA przekazuje dźwięk do odtwarzacza przed analizą rytmu lampek. Większe porcje danych i zmiany w sposobie zabezpieczania kodu zmniejszają obciążenie procesora.
-- Przed startem aplikacja gromadzi 4 sekundy dźwięku. Przy uzupełnianiu bufora i alternatywnej próbie połączenia czeka na 6 sekund zapasu. Uruchomienie stacji może przez to potrwać nieco dłużej.
-- Animacja śniegu i lampek wymaga mniej pracy procesora. Aktywne tło nadal pomaga zapobiegać uruchomieniu wygaszacza podczas słuchania radia.
+### 0.16.0 · Podcasty
+
+Wybierz **FALA → Podcasty**, wpisz nazwę audycji i naciśnij **Szukaj**. Otwórz wynik i wybierz **＋ Dodaj**. Zapisane audycje znajdziesz w **Moich podcastach**, skąd możesz je również usunąć.
+
+- Każdy podcast ma trzy listy z licznikami – **Wszystkie**, **Rozpoczęte** i **Odsłuchane**. Najnowsze odcinki są na górze, a te bez daty na końcu.
+- FALA zapamiętuje na telewizorze miejsce przerwania każdego odcinka. Po zakończeniu nagrania możesz odtworzyć je od początku.
+- Pilotem możesz wstrzymać i wznowić nagranie, cofnąć je o 15 sekund lub przewinąć o 30 sekund. Na liście odcinków strzałka w prawo prowadzi do sterowania odtwarzaniem.
+- Radio może grać podczas przeglądania katalogu. Po rozpoczęciu podcastu radio się zatrzymuje. Przycisk **Wróć do radia** przywraca wcześniej odtwarzaną stację. Wyłącznik czasowy działa też przy podcastach.
+
+Wyszukiwanie korzysta z polskiego katalogu Apple. Lista nagrań zależy od kanału RSS wydawcy. Na LG 55QNED87T6B sprawdzono kolejność 424 odcinków Radia Naukowego oraz odtwarzanie przykładowego nagrania, pauzę, przewijanie, wznowienie po ponownej instalacji i oznaczenie odcinka jako odsłuchanego.
+
+### 0.15.0 · EQ i lampki
+
+Poprawiono przekazywanie próbek dźwięku do analizatora i synchronizację z odtwarzaniem MP3 i AAC. Przywrócono ruch wykresu EQ i miganie lampek na choince. Z logo usunięto trzy poziome kreski. Przycisk **FALA** nadal otwiera menu.
+
+### 0.14.0 · Menu i ustawienia
+
+- W obu motywach przycisk **FALA** w lewym górnym rogu otwiera menu. Z wykresu EQ naciśnij **↑**, a potem **OK**. Przycisk **Wstecz** cofa o jeden poziom.
+- Menu daje dostęp do stacji, wyszukiwarki, pogody, motywów, stylów EQ, pełnego ekranu i wyjścia z aplikacji.
+- Możesz włączyć automatyczne odtwarzanie radia i pełny ekran przy starcie.
+- Wyłącznik czasowy zatrzymuje odtwarzanie po 15, 30, 60 lub 90 minutach. Telewizor pozostaje włączony.
+- Ekran **O aplikacji** zawiera wersję, dane autora, adres kontaktowy i kod QR do strony pobierania. **Aktualizacje** sprawdzają najnowsze wydanie na GitHubie. Instalacja pozostaje ręczna.
+
+### 0.13.0 · Dokładniejszy wybór miejscowości
+
+Wyniki pogody pokazują kraj, powiat, gminę i województwo, jeśli te dane są dostępne. Po przecinku możesz wpisać powiat lub gminę, np. **Nowa Wieś, Kęty**. Filtr działa także bez polskich znaków.
+
+### 0.12.0 · Wizualizacja dźwięku
+
+Wszystkie trzy style EQ pokazują 50 pasm obliczanych z dźwięku MP3 lub AAC. Lampki choinkowe reagują na niskie częstotliwości. Kiedy brakuje próbek, wykres opada. Na telewizorach bez obsługi MediaSource wizualizacja może być niedostępna.
 
 ## Logotypy stacji
 
@@ -53,18 +80,18 @@ To wydanie testowe dla **LG webOS TV**. Do instalacji potrzebujesz komputera i a
 
 5. Otwórz terminal w folderze z pobranym instalatorem. Zainstaluj i uruchom aplikację. Jeśli masz już sparowany telewizor, użyj jego nazwy zamiast fala.
 
-       ares-install -d fala pl.fala.radio_0.11.0_all.ipk
+       ares-install -d fala pl.fala.radio_0.16.0_all.ipk
        ares-launch -d fala pl.fala.radio
 
 **Sesja Developer Mode jest ograniczona czasowo.** Przed jej wygaśnięciem użyj **EXTEND** przy aktywnym połączeniu z internetem. [Instrukcja LG ze zdjęciami i opisem parowania](https://webostv.developer.lge.com/develop/getting-started/developer-mode-app).
 
 ## Zgodność i dane
 
-FALA obsługuje bezpośrednie strumienie MP3 i AAC. Pakiet 0.11.0 sprawdzono na LG 55QNED87T6B po przełączeniu 20 stacji. Na innych modelach dostępność funkcji może się różnić.
+FALA obsługuje bezpośrednie strumienie MP3 i AAC. Pakiet 0.16.0 sprawdzono na LG 55QNED87T6B z podcastem Radio Naukowe. Na innych modelach dostępność funkcji może się różnić.
 
-Stacje i ustawienia są zapisywane lokalnie. Aplikacja korzysta z serwerów nadawców, w tym przez HTTP. Wyszukiwana nazwa trafia do Radio Browser. Informacje i grafiki pochodzą też ze stron nadawców, Online Radio Box, Deezer i iTunes. Przy wyszukiwaniu okładek tytuł i wykonawca mogą trafiać do serwisów muzycznych. Pogodę dostarcza [Open-Meteo](https://open-meteo.com/), a flagi FlagCDN.
+Stacje, podcasty, postępy słuchania i ustawienia są zapisywane lokalnie. Aplikacja korzysta z serwerów nadawców, w tym przez HTTP. Nazwy stacji trafiają do Radio Browser, a zapytania o podcasty do Apple. Kanały RSS i nagrania są pobierane od wydawców. Informacje i grafiki pochodzą też ze stron nadawców, Online Radio Box, Deezer i iTunes. Przy wyszukiwaniu okładek tytuł i wykonawca mogą trafiać do serwisów muzycznych. Pogodę dostarcza [Open-Meteo](https://open-meteo.com/), a flagi FlagCDN.
 
-## Historia wydań
+## Wcześniejsze wydania
 
 - **0.11.0** · Płynniejsze odtwarzanie po zmianie stacji i mniejsze obciążenie procesora.
 - **0.10.0** · Buforowanie dźwięku i zachowanie animowanego tła przy ponownym łączeniu.
@@ -75,3 +102,4 @@ Stacje i ustawienia są zapisywane lokalnie. Aplikacja korzysta z serwerów nada
 - **0.5.0** · Ulepszone metadane utworów i audycji oraz wyszukiwanie okładek.
 
 © Konrad Kowalczyk · FALA. Aplikacja do użytku osobistego. Autor nie udziela zgody na dalsze rozpowszechnianie aplikacji ani jej kodu. Nazwy, logo, okładki i transmisje należą do ich właścicieli.
+
