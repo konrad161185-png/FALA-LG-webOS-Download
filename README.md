@@ -2,11 +2,30 @@
 
 Słuchaj radia i podcastów na telewizorze LG. Wybierz jedną z 18 stacji lub znajdź kolejne w katalogu Radio Browser. Pilotem zmienisz stację, powiększysz wizualizację i przełączysz motyw.
 
-**[Pobierz FALA 0.16.0 na LG webOS · IPK](https://github.com/konrad161185-png/FALA-LG-webOS-Download/releases/download/v0.16.0/pl.fala.radio_0.16.0_all.ipk)**  ·  [Instrukcja instalacji](#instalacja)  ·  [Wydanie 0.16.0](https://github.com/konrad161185-png/FALA-LG-webOS-Download/releases/tag/v0.16.0)
+**[Pobierz FALA 0.18.0 na LG webOS · IPK](https://github.com/konrad161185-png/FALA-LG-webOS-Download/releases/download/v0.18.0/pl.fala.radio_0.18.0_all.ipk)**  ·  [Instrukcja instalacji](#instalacja)  ·  [Wydanie 0.18.0](https://github.com/konrad161185-png/FALA-LG-webOS-Download/releases/tag/v0.18.0)
 
 ![Ekran radia w motywie klasycznym](images/klasyczny.jpg)
 
-## Zmiany od wersji 0.11.0
+## Zmiany od wersji 0.16.0
+
+### 0.18.0 · Kolory EQ z okładki
+
+Otwórz **FALA → Wygląd → Kolorystyka EQ**. Każde naciśnięcie **OK** przełącza tryb.
+
+- **Automatyczna** jest domyślna. FALA dobiera barwy słupków do okładki utworu. Przejście między paletami trwa dwie sekundy. Gdy brakuje okładki lub nie można odczytać jej kolorów, wraca klasyczna kolorystyka.
+- **Jednolita** dodaje wiersz **Kolor**. Naciśnij **OK**, aby wybrać turkus, błękit, fiolet, róż, czerwień, złoto, zieleń lub biel.
+- **Klasyczna** zachowuje dotychczasowe kolory wybranego stylu EQ.
+
+Wybór jest zapisywany na telewizorze. Kolorystyka działa w motywie klasycznym i świątecznym, także na pełnym ekranie. Lampki zachowują własne barwy.
+
+### 0.17.0 · Dynamika i duży EQ
+
+- **Dynamika EQ** pozwala wybrać spokojniejsze ruchy słupków, domyślną dynamikę naturalną lub szybką reakcję znaną z wcześniejszych wersji. Ustawienie nie zmienia reakcji lampek na muzykę.
+- **Duży EQ po bezczynności** może powiększyć wykres po 30 sekundach albo po 1, 2, 5 lub 10 minutach słuchania radia. Domyślnie funkcja jest wyłączona. Nie przerywa korzystania z menu ani podcastów. Naciśnij **OK**, aby wrócić do listy stacji.
+
+Na LG 55QNED87T6B sprawdzono trzy tryby kolorystyczne w obu motywach, zmianę palety podczas odtwarzania i zapis wyboru. Przy symulowanym braku okładki EQ wrócił do klasycznych barw.
+
+## Wersje 0.12–0.16
 
 ### 0.16.0 · Podcasty
 
@@ -17,7 +36,7 @@ Wybierz **FALA → Podcasty**, wpisz nazwę audycji i naciśnij **Szukaj**. Otw�
 - Pilotem możesz wstrzymać i wznowić nagranie, cofnąć je o 15 sekund lub przewinąć o 30 sekund. Na liście odcinków strzałka w prawo prowadzi do sterowania odtwarzaniem.
 - Radio może grać podczas przeglądania katalogu. Po rozpoczęciu podcastu radio się zatrzymuje. Przycisk **Wróć do radia** przywraca wcześniej odtwarzaną stację. Wyłącznik czasowy działa też przy podcastach.
 
-Wyszukiwanie korzysta z polskiego katalogu Apple. Lista nagrań zależy od kanału RSS wydawcy. Na LG 55QNED87T6B sprawdzono kolejność 424 odcinków Radia Naukowego oraz odtwarzanie przykładowego nagrania, pauzę, przewijanie, wznowienie po ponownej instalacji i oznaczenie odcinka jako odsłuchanego.
+Wyszukiwanie korzysta z polskiego katalogu Apple. Lista nagrań zależy od kanału RSS wydawcy. Na LG 55QNED87T6B sprawdzono kolejność 424 odcinków jednego podcastu oraz odtwarzanie przykładowego nagrania, pauzę, przewijanie, wznowienie po ponownej instalacji i oznaczenie odcinka jako odsłuchanego.
 
 ### 0.15.0 · EQ i lampki
 
@@ -80,14 +99,14 @@ To wydanie testowe dla **LG webOS TV**. Do instalacji potrzebujesz komputera i a
 
 5. Otwórz terminal w folderze z pobranym instalatorem. Zainstaluj i uruchom aplikację. Jeśli masz już sparowany telewizor, użyj jego nazwy zamiast fala.
 
-       ares-install -d fala pl.fala.radio_0.16.0_all.ipk
+       ares-install -d fala pl.fala.radio_0.18.0_all.ipk
        ares-launch -d fala pl.fala.radio
 
 **Sesja Developer Mode jest ograniczona czasowo.** Przed jej wygaśnięciem użyj **EXTEND** przy aktywnym połączeniu z internetem. [Instrukcja LG ze zdjęciami i opisem parowania](https://webostv.developer.lge.com/develop/getting-started/developer-mode-app).
 
 ## Zgodność i dane
 
-FALA obsługuje bezpośrednie strumienie MP3 i AAC. Pakiet 0.16.0 sprawdzono na LG 55QNED87T6B z podcastem Radio Naukowe. Na innych modelach dostępność funkcji może się różnić.
+FALA obsługuje bezpośrednie strumienie MP3 i AAC. Pakiet 0.18.0 sprawdzono na LG 55QNED87T6B w obu motywach. Na innych modelach dostępność funkcji może się różnić.
 
 Stacje, podcasty, postępy słuchania i ustawienia są zapisywane lokalnie. Aplikacja korzysta z serwerów nadawców, w tym przez HTTP. Nazwy stacji trafiają do Radio Browser, a zapytania o podcasty do Apple. Kanały RSS i nagrania są pobierane od wydawców. Informacje i grafiki pochodzą też ze stron nadawców, Online Radio Box, Deezer i iTunes. Przy wyszukiwaniu okładek tytuł i wykonawca mogą trafiać do serwisów muzycznych. Pogodę dostarcza [Open-Meteo](https://open-meteo.com/), a flagi FlagCDN.
 
@@ -102,4 +121,5 @@ Stacje, podcasty, postępy słuchania i ustawienia są zapisywane lokalnie. Apli
 - **0.5.0** · Ulepszone metadane utworów i audycji oraz wyszukiwanie okładek.
 
 © Konrad Kowalczyk · FALA. Aplikacja do użytku osobistego. Autor nie udziela zgody na dalsze rozpowszechnianie aplikacji ani jej kodu. Nazwy, logo, okładki i transmisje należą do ich właścicieli.
+
 
